@@ -97,7 +97,7 @@
     'packages.formatAria': 'Package format',
     'packages.demoBadge': 'Start here',
     'packages.demoDesc': 'Try it before you commit.',
-    'packages.demoReels': '4 reels',
+    'packages.demoReels': '1 reel',
     'packages.demoYoutube': '1 long video',
     'packages.demoCta': 'I want to try it',
     'packages.tapeBadge': 'Most popular',
