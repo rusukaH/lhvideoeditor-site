@@ -267,3 +267,4 @@ button { font: inherit; }
 .case dt { font-family: var(--font-mono); font-size: 18px; letter-spacing: .04em; text-transform: uppercase; color: var(--detail); }
 .case dd { margin: 0; font-size: 15px; line-height: 1.6; color: var(--muted-foreground); }
 @media (max-width: 640px) { .case div { grid-template-columns: 1fr; gap: 2px; } .case dd { font-size: 14px; } }
+.longs-single { grid-template-columns: minmax(0, 1fr); max-width: 760px; }

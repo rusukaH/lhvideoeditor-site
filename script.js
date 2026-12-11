@@ -34,7 +34,8 @@
       'videos.c8P_YpbL9Xo': 'Ludens · reel 01',
       'videos.v7CPtBnNuXg': 'Ludens · reel 02',
       'videos.km8cKfe_dXA': 'Ludens · reel 03',
-      'videos.z8yGGOIqJY8': 'Ludens · reel 04'
+      'videos.z8yGGOIqJY8': 'Ludens · reel 04',
+      'videos.DbWdd2O46vU': 'Want to Sell AI Automation? Start Here'
     },
     en: {
       'method.s1video': 'Visual identity',
@@ -48,7 +49,8 @@
       'videos.c8P_YpbL9Xo': 'Ludens · reel 01',
       'videos.v7CPtBnNuXg': 'Ludens · reel 02',
       'videos.km8cKfe_dXA': 'Ludens · reel 03',
-      'videos.z8yGGOIqJY8': 'Ludens · reel 04'
+      'videos.z8yGGOIqJY8': 'Ludens · reel 04',
+      'videos.DbWdd2O46vU': 'Want to Sell AI Automation? Start Here'
     }
   };
 
@@ -90,6 +92,9 @@
     'clients.medcofResult': '600+ clips in 3 months',
     'clients.hashtagChallenge': 'Videos that exist to sell: every second has to hold the viewer.',
     'clients.hashtagSolution': "Talking heads and VSLs with a hook in the first seconds and a structure that drives action, for one of Brazil's largest programming and data schools.",
+    'clients.intlName': 'International project',
+    'clients.intlChallenge': 'An English talking head on how to sell AI automation: a technical topic that had to be easy to follow.',
+    'clients.intlSolution': 'Editing with motion design to show the ideas on screen, with pacing and animated elements that hold attention.',
     'clients.vlogLead': 'I also edit narrative vlogs:',
     'clients.vlogViews': '50k views',
     'clients.vlogTail': " on 'moving to brasil for a girl' by isagetslost.",
