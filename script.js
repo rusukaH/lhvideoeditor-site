@@ -92,6 +92,8 @@
     'clients.medcofResult': '600+ clips in 3 months',
     'clients.hashtagChallenge': 'Videos that exist to sell: every second has to hold the viewer.',
     'clients.hashtagSolution': "Talking heads and VSLs with a hook in the first seconds and a structure that drives action, for one of Brazil's largest programming and data schools.",
+    'clients.hashtagOutcome': 'More students subscribing to the course platforms, and a partnership that lasted 9 months.',
+    'clients.hashtagResult': '9-month partnership',
     'clients.isaLink': 'See isa gets lost channel',
     'clients.intlName2': 'International project',
     'clients.isaChallenge': 'An English narrative vlog: tell a long story, her move to Brazil, and keep viewers watching to the end.',
