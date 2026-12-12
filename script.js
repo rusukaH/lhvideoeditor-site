@@ -35,7 +35,8 @@
       'videos.v7CPtBnNuXg': 'Ludens · reel 02',
       'videos.km8cKfe_dXA': 'Ludens · reel 03',
       'videos.z8yGGOIqJY8': 'Ludens · reel 04',
-      'videos.DbWdd2O46vU': 'Want to Sell AI Automation? Start Here'
+      'videos.DbWdd2O46vU': 'Want to Sell AI Automation? Start Here',
+      'videos.Z12YgEFrhUg': 'VSL de 40 min · primeiros 5 min'
     },
     en: {
       'method.s1video': 'Visual identity',
@@ -50,7 +51,8 @@
       'videos.v7CPtBnNuXg': 'Ludens · reel 02',
       'videos.km8cKfe_dXA': 'Ludens · reel 03',
       'videos.z8yGGOIqJY8': 'Ludens · reel 04',
-      'videos.DbWdd2O46vU': 'Want to Sell AI Automation? Start Here'
+      'videos.DbWdd2O46vU': 'Want to Sell AI Automation? Start Here',
+      'videos.Z12YgEFrhUg': '40-min VSL · first 5 min'
     }
   };
 
@@ -91,7 +93,7 @@
     'clients.medcofOutcome': 'The clips helped bring in many students during Black Friday.',
     'clients.medcofResult': '600+ clips in 3 months',
     'clients.hashtagChallenge': 'Videos that exist to sell: every second has to hold the viewer.',
-    'clients.hashtagSolution': "Talking heads and VSLs with a hook in the first seconds and a structure that drives action, for one of Brazil's largest programming and data schools.",
+    'clients.hashtagSolution': "Talking heads and VSLs with a hook in the first seconds and a structure that drives action, for one of Brazil's largest programming and data schools. Includes a 40-minute VSL with motion design (here, the first 5 minutes).",
     'clients.hashtagOutcome': 'More students subscribing to the course platforms, and a partnership that lasted 9 months.',
     'clients.hashtagResult': '9-month partnership',
     'clients.isaLink': 'See isa gets lost channel',
