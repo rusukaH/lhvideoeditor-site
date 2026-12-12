@@ -102,7 +102,7 @@
     'clients.isaResult': '50k views on one vlog',
     'clients.intlName': 'International project',
     'clients.intlChallenge': 'Explain, in English, how to sell AI automation, a technical topic, to people who are just starting out.',
-    'clients.intlSolution': 'Clean, objective editing, with cuts that follow the speech and nothing that distracts, so the idea stays clear from start to finish.',
+    'clients.intlSolution': 'Clean, objective editing, with SaaS-style motion (animated screens and interfaces) to show what the host is explaining, and cuts that follow the speech so the idea stays clear from start to finish.',
     'process.label': 'How it works',
     'process.title': 'You record. I handle the rest.',
     'process.s1t': 'You record',
