@@ -352,5 +352,50 @@
     $all('.reveal').forEach(function (el) { el.classList.add('revealed'); });
   }
 
+  // Analytics (GoatCounter, no cookies): the page view is counted by count.js;
+  // here we count clicks on contacts, videos and links, always with Portuguese names.
+  function track(name) {
+    if (window.goatcounter && window.goatcounter.count) {
+      window.goatcounter.count({ path: name, title: name, event: true });
+    }
+  }
+
+  function videoName(button) {
+    var player = button.closest('.video-player');
+    if (!player) return button.title;
+    var key = player.getAttribute('data-title-key');
+    var title = player.getAttribute('data-title') ||
+      (PT[key] != null ? PT[key] : (EXTRA.pt && EXTRA.pt[key]) || key);
+    return title + ' (' + player.getAttribute('data-video') + ')';
+  }
+
+  document.addEventListener('click', function (event) {
+    var el = event.target.closest && event.target.closest('a, button');
+    if (!el) return;
+    var href = el.getAttribute('href') || '';
+    if (el.hasAttribute('data-whatsapp')) {
+      var where = el.classList.contains('whatsapp-float') ? 'flutuante' : (el.closest('.hero') ? 'topo' : 'contato');
+      track('whatsapp-' + where);
+    } else if (el.classList.contains('video-poster')) {
+      track('video: ' + videoName(el));
+    } else if (el.classList.contains('language-option')) {
+      track('idioma-' + el.getAttribute('data-lang'));
+    } else if (el.id === 'copy-email') {
+      track('email-copiado');
+    } else if (href.indexOf('mailto:') === 0) {
+      track('email');
+    } else if (href === '#clientes') {
+      track('ver-trabalhos');
+    } else if (/instagram\.com\/lhvideoeditor/.test(href)) {
+      track('instagram');
+    } else if (/linkedin\.com\/in\/lhvideoeditor/.test(href)) {
+      track('linkedin');
+    } else if (/x\.com\/lhvideoeditor/.test(href)) {
+      track('x');
+    } else if (/^https?:/.test(href)) {
+      track('link: ' + href.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''));
+    }
+  }, true);
+
   applyLanguage(detectLanguage(), false);
 })();
