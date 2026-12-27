@@ -35,7 +35,6 @@
       'videos.v7CPtBnNuXg': 'Ludens · reel 02',
       'videos.km8cKfe_dXA': 'Ludens · reel 03',
       'videos.z8yGGOIqJY8': 'Ludens · reel 04',
-      'videos.DbWdd2O46vU': 'Want to Sell AI Automation? Start Here',
       'videos.Z12YgEFrhUg': 'VSL de 40 min · primeiros 5 min'
     },
     en: {
@@ -51,7 +50,6 @@
       'videos.v7CPtBnNuXg': 'Ludens · reel 02',
       'videos.km8cKfe_dXA': 'Ludens · reel 03',
       'videos.z8yGGOIqJY8': 'Ludens · reel 04',
-      'videos.DbWdd2O46vU': 'Want to Sell AI Automation? Start Here',
       'videos.Z12YgEFrhUg': '40-min VSL · first 5 min'
     }
   };
@@ -105,9 +103,6 @@
     'clients.maxLink': 'See Max and Jacqui Travel Guides channel',
     'clients.maxChallenge': 'An English travel guide: bring together where to stay, transport, costs and a 3-day itinerary for Bocas del Toro, Panama, in a single video.',
     'clients.maxSolution': 'Editing of the full guide, almost 13 minutes long, with the practical information first and then the itinerary, day by day.',
-    'clients.intlName': 'International project',
-    'clients.intlChallenge': 'Explain, in English, how to sell AI automation, a technical topic, to people who are just starting out.',
-    'clients.intlSolution': 'Clean, objective editing, with SaaS-style motion (animated screens and interfaces) to show what the host is explaining, and cuts that follow the speech so the idea stays clear from start to finish.',
     'process.label': 'How it works',
     'process.title': 'You record. I handle the rest.',
     'process.s1t': 'You record',
